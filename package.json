@@ -43,6 +43,7 @@
   "jshintConfig": {
     "undef": true,
     "unused": true,
-    "esversion": 8
+    "esversion": 11,
+    "node": true
   }
 }
